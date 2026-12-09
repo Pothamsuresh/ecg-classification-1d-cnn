@@ -1,0 +1,14 @@
+# Dataset (too large for GitHub, download it from Kaggle, see README)
+mitbih_train.csv
+mitbih_test.csv
+ptbdb_normal.csv
+ptbdb_abnormal.csv
+
+# Saved models created by the notebook (can be very large)
+*.pkl
+*.h5
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
